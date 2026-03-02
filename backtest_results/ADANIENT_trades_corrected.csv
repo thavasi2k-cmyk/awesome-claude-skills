@@ -1,0 +1,2 @@
+ticker,entry_date,exit_date,holding_days,entry_price,exit_price,shares,profit,profit_pct,exit_reason,capital_before,capital_after
+ADANIENT.NS,2022-03-17,2022-04-26,40,1816.4088134765625,2391.03369140625,1,574.6248779296875,31.635217450297958,TARGET_30%,17857.14285714286,18431.767735072546

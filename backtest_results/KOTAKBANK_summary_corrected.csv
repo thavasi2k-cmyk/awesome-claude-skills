@@ -1,0 +1,27 @@
+Metric,Value
+Stock,KOTAKBANK.NS
+Start Date,2022-01-01
+End Date,2024-12-31
+Initial Capital,17857.14285714286
+Final Capital,17707.18387276786
+Total Return,-149.958984375
+Total Return %,-0.8397703124999999
+NIFTY Return %,34.15014120672075
+Alpha %,-34.98991151922075
+Total Trades,1
+Winners,0
+Losers,1
+Win Rate %,0.0
+Avg Win,0
+Avg Loss,-149.958984375
+Avg Win %,0
+Avg Loss %,-6.376222145058241
+Largest Win,-149.958984375
+Largest Loss,-149.958984375
+Largest Win %,-6.376222145058241
+Largest Loss %,-6.376222145058241
+Profit Factor,0.0
+Expectancy,-149.958984375
+Sharpe Ratio,-1.190087142137382
+Max Drawdown %,-0.8397703124999999
+Avg Holding Days,30.0

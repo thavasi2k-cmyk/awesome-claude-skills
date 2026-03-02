@@ -1,0 +1,2 @@
+ticker,entry_date,exit_date,holding_days,entry_price,exit_price,shares,profit,profit_pct,exit_reason,capital_before,capital_after
+HINDUNILVR.NS,2022-09-22,2022-11-14,53,2531.6689453125,2326.278076171875,1,-205.390869140625,-8.112864421745014,STOP_LOSS,17857.14285714286,17651.751988002234

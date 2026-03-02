@@ -1,0 +1,27 @@
+Metric,Value
+Stock,HINDUNILVR.NS
+Start Date,2022-01-01
+End Date,2024-12-31
+Initial Capital,17857.14285714286
+Final Capital,17651.751988002234
+Total Return,-205.390869140625
+Total Return %,-1.1501888671874998
+NIFTY Return %,34.15014120672075
+Alpha %,-35.30033007390825
+Total Trades,1
+Winners,0
+Losers,1
+Win Rate %,0.0
+Avg Win,0
+Avg Loss,-205.390869140625
+Avg Win %,0
+Avg Loss %,-8.112864421745014
+Largest Win,-205.390869140625
+Largest Loss,-205.390869140625
+Largest Win %,-8.112864421745014
+Largest Loss %,-8.112864421745014
+Profit Factor,0.0
+Expectancy,-205.390869140625
+Sharpe Ratio,-0.6423199993053385
+Max Drawdown %,-1.1988283752247153
+Avg Holding Days,53.0

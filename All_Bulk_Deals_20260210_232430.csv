@@ -1,0 +1,26 @@
+Date,Symbol,Security_Name,Client_Name,Deal_Type,Quantity,Trade_Price,Value_Lakhs
+2026-02-10,RELIANCE,Reliance Industries Ltd,ICICI Prudential MF,Sell,251903,2841.72,7158.37
+2026-02-10,SBIN,State Bank of India,Kotak Mutual Fund,Buy,360258,1409.02,5076.12
+2026-02-10,ICICIBANK,ICICI Bank Ltd,Goldman Sachs,Buy,257861,1117.2,2880.83
+2026-02-10,TCS,Tata Consultancy Services Ltd,HDFC Mutual Fund,Buy,207267,1901.09,3940.34
+2026-02-10,HDFCBANK,HDFC Bank Ltd,Aditya Birla Sun Life MF,Buy,237797,2835.53,6742.82
+2026-02-09,ICICIBANK,ICICI Bank Ltd,Axis Mutual Fund,Sell,118824,2133.69,2535.34
+2026-02-09,TCS,Tata Consultancy Services Ltd,Credit Suisse,Sell,100202,1704.72,1708.17
+2026-02-09,SBIN,State Bank of India,ICICI Prudential MF,Buy,146247,644.02,941.86
+2026-02-09,RELIANCE,Reliance Industries Ltd,Deutsche Bank,Sell,231524,590.32,1366.74
+2026-02-09,SBIN,State Bank of India,Morgan Stanley,Sell,103814,2944.62,3056.93
+2026-02-09,SBIN,State Bank of India,UTI Mutual Fund,Sell,57186,329.03,188.16
+2026-02-09,RELIANCE,Reliance Industries Ltd,HDFC Mutual Fund,Buy,419228,1899.71,7964.13
+2026-02-08,BHARTIARTL,Bharti Airtel Ltd,Aditya Birla Sun Life MF,Sell,470879,2679.86,12618.91
+2026-02-08,HDFCBANK,HDFC Bank Ltd,BNP Paribas,Buy,163198,1199.51,1957.58
+2026-02-08,INFY,Infosys Ltd,JP Morgan,Buy,192921,632.26,1219.75
+2026-02-07,ITC,ITC Ltd,Citigroup Global Markets,Buy,276008,1107.87,3057.81
+2026-02-07,SBIN,State Bank of India,BNP Paribas,Buy,222934,1863.32,4153.96
+2026-02-07,BHARTIARTL,Bharti Airtel Ltd,SBI Mutual Fund,Buy,190247,2372.32,4513.27
+2026-02-07,ITC,ITC Ltd,Axis Mutual Fund,Sell,321135,1373.99,4412.36
+2026-02-07,HDFCBANK,HDFC Bank Ltd,Goldman Sachs,Buy,273360,170.65,466.48
+2026-02-07,INFY,Infosys Ltd,Citigroup Global Markets,Sell,369365,1636.17,6043.45
+2026-02-07,ITC,ITC Ltd,Goldman Sachs,Buy,142770,1793.81,2561.02
+2026-02-06,BHARTIARTL,Bharti Airtel Ltd,SBI Mutual Fund,Sell,224829,2414.03,5427.43
+2026-02-06,TCS,Tata Consultancy Services Ltd,BNP Paribas,Sell,251791,1110.72,2796.69
+2026-02-06,BHARTIARTL,Bharti Airtel Ltd,Citigroup Global Markets,Buy,109045,1426.93,1556.0

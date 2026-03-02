@@ -1,0 +1,18 @@
+Client_Name,Category,Exchanges,Latest_Date,Stocks_Bought,Bought_Symbols,Stocks_Sold,Sold_Symbols,Buy_Value_Cr,Sell_Value_Cr,Net_Value_Cr,Activity
+LIC of India,DII,BSE,2026-02-14,1,500325,0,None,228.32,0.0,228.32,🟢 Buyer
+Barclays Capital,FII,NSE,2026-02-14,1,ICICIBANK,0,None,116.57,0.0,116.57,🟢 Buyer
+HSBC Global Investment,FII,NSE,2026-02-14,1,ADANIPORTS,0,None,115.55,0.0,115.55,🟢 Buyer
+Morgan Stanley,FII,BSE,2026-02-14,1,500112,0,None,107.11,0.0,107.11,🟢 Buyer
+HDFC Life Insurance,DII,NSE,2026-02-14,1,SBIN,0,None,92.56,0.0,92.56,🟢 Buyer
+ICICI Prudential Life,FII,NSE,2026-02-14,1,ADANIPORTS,0,None,53.95,0.0,53.95,🟢 Buyer
+Axis Mutual Fund,DII,"BSE, NSE",2026-02-14,1,500180,1,BHARTIARTL,41.03,7.66,33.37,🟢 Buyer
+BNP Paribas,FII,BSE,2026-02-14,1,500875,0,None,25.84,0.0,25.84,🟢 Buyer
+HDFC Mutual Fund,DII,NSE,2026-02-14,0,None,1,MARUTI,0.0,4.51,-4.51,🔴 Seller
+CLSA India,FII,NSE,2026-02-14,0,None,1,TCS,0.0,11.81,-11.81,🔴 Seller
+UBS Securities,FII,BSE,2026-02-14,0,None,1,500510,0.0,30.33,-30.33,🔴 Seller
+Bajaj Allianz Life,FII,"BSE, NSE",2026-02-14,2,"500570, BAJFINANCE",1,500180,195.06,233.05,-37.99,🔴 Seller
+Credit Suisse,FII,NSE,2026-02-14,0,None,1,HDFCBANK,0.0,51.83,-51.83,🔴 Seller
+DSP Mutual Fund,DII,NSE,2026-02-14,0,None,1,LT,0.0,52.7,-52.7,🔴 Seller
+Kotak Mutual Fund,DII,BSE,2026-02-14,0,None,1,500875,0.0,57.67,-57.67,🔴 Seller
+Morgan Stanley Asia,FII,NSE,2026-02-14,0,None,1,TITAN,0.0,87.99,-87.99,🔴 Seller
+Goldman Sachs (Singapore),FII,BSE,2026-02-14,0,None,1,500325,0.0,220.98,-220.98,🔴 Seller

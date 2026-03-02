@@ -1,0 +1,11 @@
+Symbol,Buy_Count,Sell_Count,Total_Transactions,Buy_Value_Cr,Sell_Value_Cr,Net_Value_Cr,Signal
+INFY,7,7,14,1115.87,420.34,695.53,🟢 Net Buying
+TCS,9,7,16,1060.33,415.3,645.03,🟢 Net Buying
+BHARTIARTL,3,1,4,48.68,27.17,21.52,🟢 Net Buying
+RELIANCE,3,5,8,235.69,224.79,10.91,🟢 Net Buying
+ICICIBANK,2,7,9,426.27,456.45,-30.18,🔴 Net Selling
+LT,1,3,4,178.8,214.56,-35.76,🔴 Net Selling
+SBIN,6,4,10,101.66,163.44,-61.78,🔴 Net Selling
+ITC,3,5,8,41.03,235.37,-194.34,🔴 Net Selling
+HINDUNILVR,4,6,10,600.32,1149.51,-549.19,🔴 Net Selling
+HDFCBANK,4,3,7,155.92,726.1,-570.17,🔴 Net Selling

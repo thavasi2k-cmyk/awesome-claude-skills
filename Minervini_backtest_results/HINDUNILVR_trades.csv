@@ -1,0 +1,2 @@
+ticker,entry_date,exit_date,holding_days,entry_price,exit_price,shares,profit,profit_pct,exit_reason,capital_before,capital_after
+HINDUNILVR.NS,2023-07-06,2023-07-10,4,2630.875244140625,2534.928466796875,1,-95.94677734375,-3.646952760585609,STOP_LOSS,8928.57142857143,8832.62465122768

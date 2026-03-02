@@ -1,0 +1,27 @@
+Metric,Value
+Stock,DRREDDY.NS
+Start Date,2022-01-01
+End Date,2024-12-31
+Initial Capital,17857.14285714286
+Final Capital,18634.06924874442
+Total Return,776.9263916015625
+Total Return %,4.35078779296875
+NIFTY Return %,34.15014120672075
+Alpha %,-29.799353413751998
+Total Trades,3
+Winners,3
+Losers,0
+Win Rate %,100.0
+Avg Win,258.9754638671875
+Avg Loss,0
+Avg Win %,12.123351631616421
+Avg Loss %,0
+Largest Win,372.4537353515625
+Largest Loss,153.124755859375
+Largest Win %,19.327573420956057
+Largest Loss %,6.052793529831324
+Profit Factor,776.9263916015625
+Expectancy,258.9754638671875
+Sharpe Ratio,1.1856201423014348
+Max Drawdown %,-1.1864005110304414
+Avg Holding Days,91.0

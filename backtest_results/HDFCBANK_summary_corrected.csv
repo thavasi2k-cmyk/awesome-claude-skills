@@ -1,0 +1,27 @@
+Metric,Value
+Stock,HDFCBANK.NS
+Start Date,2022-01-01
+End Date,2024-12-31
+Initial Capital,17857.14285714286
+Final Capital,17494.881870814734
+Total Return,-362.260986328125
+Total Return %,-2.0286615234375
+NIFTY Return %,34.15014120672075
+Alpha %,-36.178802730158246
+Total Trades,3
+Winners,0
+Losers,3
+Win Rate %,0.0
+Avg Win,0
+Avg Loss,-120.753662109375
+Avg Win %,0
+Avg Loss %,-5.464434999225291
+Largest Win,-83.7344970703125
+Largest Loss,-184.2015380859375
+Largest Win %,-3.4215400454233103
+Largest Loss %,-7.385535455101411
+Profit Factor,0.0
+Expectancy,-120.753662109375
+Sharpe Ratio,-0.8301594985305053
+Max Drawdown %,-2.0933076171875
+Avg Holding Days,42.333333333333336

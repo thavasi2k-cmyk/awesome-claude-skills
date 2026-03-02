@@ -1,0 +1,2 @@
+ticker,entry_date,exit_date,holding_days,entry_price,exit_price,shares,profit,profit_pct,exit_reason,capital_before,capital_after
+KOTAKBANK.NS,2022-11-16,2022-12-16,30,391.9744873046875,366.9813232421875,6,-149.958984375,-6.376222145058241,TREND_BREAK,17857.14285714286,17707.18387276786
